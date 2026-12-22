@@ -1,4 +1,4 @@
-# Fetch report v4 (maintenance) — 2026-12-21 21:46 UTC
+# Fetch report v4 (maintenance) — 2026-12-22 19:59 UTC
 
 - futures top-up: 6 days merged
 - pledge top-up: rolling 45d window saved (58 records)
