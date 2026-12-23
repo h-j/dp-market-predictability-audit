@@ -1,8 +1,5 @@
-# Fetch report v4 (maintenance) — 2026-12-22 19:59 UTC
+# Fetch report v4 (maintenance) — 2026-12-23 19:39 UTC
 
-- futures top-up: 6 days merged
-- pledge top-up: rolling 45d window saved (58 records)
-- slb: daily snapshot saved
-- surveillance: asm_current saved
-- surveillance: gsm_current saved
+- futures top-up: 0 days merged
+- pledge top-up: HTTP 403
 - rbi: no scanner state found - skipping (historical series already complete)
