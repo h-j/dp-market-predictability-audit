@@ -1,7 +1,7 @@
-# Fetch report v4 (maintenance) — 2026-12-28 23:27 UTC
+# Fetch report v4 (maintenance) — 2026-12-29 20:54 UTC
 
 - futures top-up: 5 days merged
-- pledge top-up: rolling 45d window saved (58 records)
+- pledge top-up: rolling 45d window saved (59 records)
 - slb: daily snapshot saved
 - surveillance: asm_current saved
 - surveillance: gsm_current saved
